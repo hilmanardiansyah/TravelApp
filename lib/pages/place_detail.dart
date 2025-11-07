@@ -38,7 +38,7 @@ class _PlaceDetailScreenState extends State<PlaceDetailScreen> {
         ),
         centerTitle: true,
         title: const Text(
-          "Detali Page",
+          "Detail Page",
           style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
         ),
         actions: [

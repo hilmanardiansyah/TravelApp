@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:travel_app/const.dart';
+import 'package:travel_app/widgets/recomendate.dart';
 import 'package:iconsax/iconsax.dart';
 import 'package:travel_app/models/travel_model.dart';
 import 'package:travel_app/pages/place_detail.dart';
@@ -121,6 +122,7 @@ class _TravelHomeScreenState extends State<TravelHomeScreen> {
                           ),
                         );
                       },
+                      child: Recomendate(destination: recomendate[index]),
                     ),
                   ),
                 ),
